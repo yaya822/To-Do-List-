@@ -1,0 +1,151 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f6f8;
+}
+.container{
+width:900px;
+margin:20px auto;
+background:white;
+border-radius:10px;
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+padding:20px;
+}
+nav{
+    justify-content: space-around;
+    display: flex;
+    margin-bottom: 20px;
+}
+nav button{
+    background: #007bff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.4s ease;
+}
+nav button:hover{
+    background: #0056b3;
+}
+section{
+    display: none;
+}
+section.active{
+    display: block;
+}
+input  textarea{
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 0 0 5px 5px; 
+}
+#Notes input ,textarea {
+   width:98%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 0 0 5px 5px; 
+}
+ul{
+    list-style: none;
+    padding: 0;
+
+}
+li{
+    padding: 8px;
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: #f9f9f9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.comp_btn{
+    background: rgb(43, 129, 76);
+    border-radius: 6px;
+    padding: 5px 10px;
+}
+.supp_btn{
+    background: #dc3545;
+    border-radius: 6px;
+    padding: 5px 10px;
+
+}
+.completed{
+text-decoration:line-through;
+color:#888; 
+}
+.dark{
+background:#121212;
+color:white;
+}
+.dark .container{
+background:#1e1e1e;
+}
+.dark input,
+.dark textarea,
+.dark button,
+.dark li {
+    background: #2a2a2a;
+    color: #f0f0f0;
+    border: 1px solid #444;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:10px;
+}
+.note-box{
+background:#fdf6e3;
+padding:15px;
+border-radius:8px;
+min-height:80px;
+margin-top:10px;
+white-space:pre-wrap;
+}
+table, th, td{
+border:1px solid #ccc;
+padding:8px;
+text-align:left;
+}
+.timer{
+font-size:40px;
+text-align:center;
+margin:20px 0;
+}
+h2{
+border-bottom:2px solid #ddd;
+padding-bottom:5px;
+}
+
+button{
+padding:8px 14px;
+margin:5px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold ;
+}
+.btn-add{ 
+    background:#28a745; 
+    color:white; }
+.comp_btn{ background:#ffc107; color:black; }
+
+.btn-save{ background:#007bff; color:white;
+}
+.btn-stop{ background:#dc3545; color:white;
+}
+.btn-reset{ background:#6c757d; color:white;
+}
+.btn-save{ background:#007bff; color:white;
+}
+#btn_sup{
+    background:#dc3545; color:white;
+}
+.time{
+    text-align: center;
+}

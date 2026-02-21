@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>apps</title>
+    <link rel="stylesheet" href="style.css"
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <button  onclick="showSection(ToDo)" >To-Do List </button>
+            <button onclick="showSection(Notes)">Notes</button>
+            <button onclick="showSection(Timer)">Timer</button>
+            <button onclick="showSection(Paramètres)">Paramètres</button>
+        </nav>
+        <section id="ToDo">
+        <h2>To-Do List</h2>
+        <form id="taskForm">
+        <input id="taskInput" placeholder="Nouvelle tache">
+        <br>
+        <button class="btn-add">Ajouter</button>
+        <ul id="taskListe"></ul>
+        </form>
+        </section>
+        <section id="Notes">
+        <h2>Notes rapides</h2>
+        <input id="noteTitle" placeholder="titre de la note">
+        <br>
+        <textarea id="noteInput" placeholder="Ecris ta note ici ..."></textarea>
+        <br>
+        <button class="btn-save" onclick="addNote()">Ajouter Note</button>
+        <table border="1px" id="tabl">
+            <thead>
+            <tr>
+                <th>Titre</th>
+                <th>Note</th>
+                <th>Action</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td colspan="3" id="note_vide">Aucune note ajoutee </td>
+            </tr>
+            </tbody>
+        </table>
+        </section>
+        <section id="Timer">
+            <h2>Timer</h2>
+            <div id="time"></div>
+            <button class="btn-save" onclick="startTimer()">Demarrer</button>
+            <button class="btn-stop" onclick="stopTimer()">Arreter</button>
+            <button class="btn-reset" onclick="resetTimer()">Reinitialiser</button>
+        </section>
+        <section id="Paramètres">
+            <h2>Paramètres</h2>
+            <input type="checkbox" id="darkMode">
+            <br>
+             Mode sombre
+            <br>
+            <button class="btn-reset" onclick="resetNotes()">Reinitialiser les notes</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
